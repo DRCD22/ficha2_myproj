@@ -1,20 +1,8 @@
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto filEste é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
-Este é o exemplo de um ficheiro de texto file1
+fEliminei a primeira linha e escrevi esta!!
 
 
+
+
+
+
+FFiz uma alteração dentro do ficheiro
