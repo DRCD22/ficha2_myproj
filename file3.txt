@@ -7,4 +7,8 @@ Este exercício está englobado no âmbito da ficha 1 de Git
 
 
 Alteracao no MASTER
+<<<<<<< HEAD
+Alteracao no Master
+=======
 Alteracao no NovaFeature
+>>>>>>> NovaFeature

@@ -6,4 +6,10 @@ fEliminei a primeira linha e escrevi esta!!
 
 
 FFiz uma alteração dentro do ficheiro
+<<<<<<< HEAD
 Alteracao no branch NOVAFEATURE
+=======
+Alteracoes efetuadas no branch NovaFeature
+Alteracoes efetuadas no branch NovaFeature
+Alteracao no branch Master
+>>>>>>> master
