@@ -6,3 +6,4 @@ fEliminei a primeira linha e escrevi esta!!
 
 
 FFiz uma alteração dentro do ficheiro
+Alteracao no branch NOVAFEATURE
